@@ -1,0 +1,1 @@
+import {Chip} from '@mui/material'; import type {DocStatus} from '../types'; export default function StatusChip({status}:{status:DocStatus}){const color=status==='Đã phê duyệt'?'success':status==='Chờ phê duyệt'?'warning':'error';return <Chip size="small" label={status} color={color} variant="outlined"/>;}
